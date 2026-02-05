@@ -1,0 +1,29 @@
+# --- SEGURANÇA (O mais importante) ---
+# Nunca suba suas chaves de API para o GitHub
+.env
+
+# --- PYTHON ---
+# Ignora pastas de ambiente virtual
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- STREAMLIT ---
+# Ignora configurações locais do Streamlit e credenciais
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# --- FERRAMENTAS (uv) ---
+# O pyproject.toml e uv.lock DEVEM ser subidos, 
+# mas as pastas de cache do uv não.
+.uv/
+
+# --- SISTEMA OPERACIONAL ---
+.DS_Store
+Thumbs.db
+
+# --- JUPYTER NOTEBOOK ---
+.ipynb_checkpoints
